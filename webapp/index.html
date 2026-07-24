@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Магазин</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+<header class="header">
+  <h1 class="header-title">Магазин</h1>
+  <div class="header-actions">
+    <button id="search-toggle" class="icon-button" aria-label="Поиск">🔍</button>
+    <button id="orders-toggle" class="icon-button" aria-label="История заказов">🧾</button>
+    <button id="cart-toggle" class="icon-button" aria-label="Корзина">
+      🛒<span id="cart-badge" class="badge" hidden>0</span>
+    </button>
+  </div>
+</header>
+
+<div id="search-bar" class="search-bar" hidden>
+  <input id="search-input" type="text" placeholder="Поиск товаров" />
+</div>
+
+<nav id="categories" class="categories"></nav>
+
+<main id="catalog-view" class="view">
+  <div id="products" class="products"></div>
+  <p id="catalog-empty" class="empty-state" hidden>Ничего не найдено.</p>
+</main>
+
+<main id="cart-view" class="view" hidden>
+  <div id="cart-items" class="cart-items"></div>
+  <p id="cart-empty" class="empty-state" hidden>Корзина пуста.</p>
+</main>
+
+<main id="orders-view" class="view" hidden>
+  <div id="orders-list" class="orders-list"></div>
+  <p id="orders-empty" class="empty-state" hidden>Заказов пока нет.</p>
+</main>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

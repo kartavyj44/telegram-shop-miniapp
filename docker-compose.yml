@@ -1,0 +1,10 @@
+services:
+  shop:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./shop.sqlite3:/app/shop.sqlite3
+      - ./logs:/app/logs
